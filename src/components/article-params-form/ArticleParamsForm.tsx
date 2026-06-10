@@ -19,9 +19,7 @@ import { Text } from 'src/ui/text';
 import clsx from 'clsx';
 
 interface ArticleParamsFormProps {
-	// Текущее глобальное состояние страницы
 	currentSettings: ArticleStateType;
-	// Функция для обновления этого состояния
 	onSettingsChange: (newSettings: ArticleStateType) => void;
 }
 
